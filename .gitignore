@@ -1,0 +1,22 @@
+# أسرار: ما تترفعش أبدا
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# ملفات بتتولّد وقت التشغيل
+data/users/
+notes/
+memory.json
+traces.jsonl
+docs/guide.html
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

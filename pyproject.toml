@@ -1,0 +1,9 @@
+[project]
+name = "agents-lab"
+version = "1.0.0"
+description = "Every major LLM agent pattern, production-style, with zero third-party dependencies"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["agentlab*"]
